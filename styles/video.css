@@ -44,29 +44,36 @@
 }
 
 .video-grid {
-  display: grid;
+  display: grid; /* Turns the container into a CSS Grid layout */
+  grid-template-columns: repeat(
+    4,
+    1fr
+  ); /* Default (desktop): 4 equal-width columns */
+  column-gap: 16px; /* 16px horizontal space between columns */
+  row-gap: 40px; /* 40px vertical space between rows */
+}
 
-  column-gap: 16px;
-  row-gap: 40px;
+@media (max-width: 999px) {
+  /* Applies only on screens 999px wide or narrower */
+  .video-grid {
+    grid-template-columns: repeat(3, 1fr); /* Switches to 3 equal columns */
+  }
 }
 
 @media (max-width: 750px) {
+  /* Applies only on screens 750px wide or narrower */
   .video-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr); /* Switches to 2 equal columns */
   }
 }
 
-@media (min-width: 1000px) {
+@media (max-width: 500px) {
+  /* Applies only on screens 480px wide or narrower (phones) */
   .video-grid {
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr; /* Switches to 1 full-width column */
   }
 }
 
-@media (min-width: 751px) and (max-width: 999px) {
-  .video-grid {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
-}
 
 .video-time {
   font-size: 12px;
