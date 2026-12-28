@@ -67,10 +67,28 @@
   }
 }
 
-@media (max-width: 500px) {
-  /* Applies only on screens 480px wide or narrower (phones) */
+@media (max-width: 560px) {
   .video-grid {
-    grid-template-columns: 1fr; /* Switches to 1 full-width column */
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+    column-gap: 0;
+  }
+
+  .thumbnail-row {
+    margin-bottom: 10px;
+  }
+
+  .thumbnail {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+  }
+
+  .video-time {
+    border-radius: 4px;
   }
 }
 
