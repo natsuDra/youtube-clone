@@ -167,8 +167,6 @@
   height: 32px;
   border-radius: 16px;
 }
-
-
 @media (max-width: 560px) {
   .header {
     padding-left: 8px;
@@ -185,11 +183,11 @@
   .hamburger-menu {
     margin-left: 4px;
     margin-right: 10px;
-    height: 22px;
+    height: 25px;
   }
 
   .youtube-logo {
-    height: 18px;
+    height: 20px;
   }
 
   /* Keep search & mic grouped with the right-side icons, away from the logo */
@@ -213,38 +211,37 @@
     height: 32px;
     background-color: transparent;
     border: none;
-    margin: 0;
+    margin: 2px;
     padding: 0;
   }
 
   .search-icon,
   .voice-search-icon {
-    height: 22px;
+    height: 25px;
   }
 
   .right-section {
     width: auto;
     margin-left: 0;
-    margin-right: 0;
+    margin-right: 2px;
     gap: 10px;
     flex-shrink: 0;
   }
 
   .upload-icon-container {
-    margin-right: 0;
+    margin-right: 2px;
   }
 
   .upload-icon,
   .notifications-icon {
-    height: 22px;
+    height: 25px;
   }
 
   .current-user-picture {
-    height: 28px;
-    width: 28px;
+    height: 32px;
+    width: 32px;
     border-radius: 50%;
     object-fit: cover;
-    margin-left: 2px;
+    margin-left: 5px;
   }
 }
-
