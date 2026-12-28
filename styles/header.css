@@ -168,8 +168,6 @@
   border-radius: 16px;
 }
 
-
-
 @media (max-width: 560px) {
   .header {
     padding-left: 8px;
@@ -223,17 +221,21 @@
   .right-section {
     width: auto;
     margin-right: 0;
-    margin-left: 34px;
+    margin-left: 20px;
     gap: 8px;
   }
 
   .upload-icon-container {
-    margin-right: 18px; /* Pushes upload further left away from notifications */
+    margin-right: 28px; /* Pushes upload further left away from notifications */
   }
 
   .upload-icon,
   .notifications-icon {
     height: 25px;
+  }
+
+  .notifications-icon-container {
+    margin-right: 10px;
   }
 
   .upload-icon {
@@ -245,6 +247,7 @@
     width: 32px;
     border-radius: 50%;
     object-fit: cover;
-    margin-left: 18px;
+    margin-left: 30px;
+    margin-right: 10px;
   }
 }
