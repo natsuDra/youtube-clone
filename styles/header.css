@@ -168,32 +168,35 @@
   border-radius: 16px;
 }
 
+
 @media (max-width: 560px) {
   .header {
     padding-left: 8px;
-    padding-right: 8px;
+    padding-right: 10px;
+    justify-content: space-between;
   }
 
   .left-section {
     width: auto;
     flex-shrink: 0;
-    gap: 8px;
+    gap: 0;
   }
 
   .hamburger-menu {
-    margin-left: 13px;
-    margin-right: 22px;
-    height: 25px;
+    margin-left: 4px;
+    margin-right: 10px;
+    height: 22px;
   }
 
   .youtube-logo {
-    height: 20px;
+    height: 18px;
   }
 
+  /* Keep search & mic grouped with the right-side icons, away from the logo */
   .middle-section {
     flex: 0 0 auto;
     margin-left: auto;
-    margin-right: 30;
+    margin-right: 6px;
     max-width: none;
     gap: 4px;
   }
@@ -206,48 +209,42 @@
 
   .search-button,
   .voice-search-button {
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
     background-color: transparent;
     border: none;
     margin: 0;
+    padding: 0;
   }
 
   .search-icon,
   .voice-search-icon {
-    height: 30px;
+    height: 22px;
   }
 
   .right-section {
     width: auto;
+    margin-left: 0;
     margin-right: 0;
-    margin-left: 20px;
-    gap: 8px;
+    gap: 10px;
+    flex-shrink: 0;
   }
 
   .upload-icon-container {
-    margin-right: 28px; /* Pushes upload further left away from notifications */
+    margin-right: 0;
   }
 
   .upload-icon,
   .notifications-icon {
-    height: 25px;
-  }
-
-  .notifications-icon-container {
-    margin-right: 10px;
-  }
-
-  .upload-icon {
-    margin-right: 30;
+    height: 22px;
   }
 
   .current-user-picture {
-    height: 32px;
-    width: 32px;
+    height: 28px;
+    width: 28px;
     border-radius: 50%;
     object-fit: cover;
-    margin-left: 30px;
-    margin-right: 10px;
+    margin-left: 2px;
   }
 }
+
